@@ -1,0 +1,7 @@
+# Se crean al usar el bot: tus respuestas y tus capturas
+respuestas.txt
+buzon_preguntas/
+
+# Entorno de Python y cachés de tu PC
+venv/
+__pycache__/
